@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-05T08:30:31+09:00",
+  "run_at": "2026-12-05T13:43:26+09:00",
   "trigger": "schedule",
-  "run_id": "47447233302",
-  "previous_run_at": "2026-12-05T01:22:57+09:00",
+  "run_id": "47480132711",
+  "previous_run_at": "2026-12-05T08:30:31+09:00",
   "gemini": {
     "status": "ok",
     "detail": "",
@@ -21,13 +21,13 @@
   },
   "errors": [],
   "last_success": {
-    "gemini": "2026-12-05T08:30:31+09:00",
+    "gemini": "2026-12-05T13:43:26+09:00",
     "aozora": null,
     "wikipedia": "2026-12-05T01:22:57+09:00"
   },
   "stale_external_collection": false,
-  "total_unique": 1057,
-  "published_bits": "5211384",
+  "total_unique": 1061,
+  "published_bits": "5247368",
   "v5_policy": {
     "story_documents_per_ai_success": 3,
     "kk_documents_per_ai_success": 1,
