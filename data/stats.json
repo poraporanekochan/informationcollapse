@@ -1,13 +1,13 @@
 {
-  "published_bits": "5402544",
-  "document_count": 75,
-  "record_count": 1080,
-  "unique_visible_record_count": 1080,
+  "published_bits": "5440200",
+  "document_count": 76,
+  "record_count": 1084,
+  "unique_visible_record_count": 1084,
   "shard_count": 454,
-  "ai_generated_count": 207,
+  "ai_generated_count": 211,
   "external_record_count": 806,
   "aozora_record_count": 0,
-  "last_actual_ai_generation": "2026-12-06T20:44:17+09:00",
-  "as_of": "2026-12-06T20:44:17+09:00",
+  "last_actual_ai_generation": "2026-12-07T04:31:26+09:00",
+  "as_of": "2026-12-07T04:31:26+09:00",
   "definition": "archive/内の公開TXTファイルをUTF-8で符号化した実バイト数×8。ブラウザの表示ビット数とは別。"
 }
