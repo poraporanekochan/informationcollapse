@@ -18,3 +18,24 @@
 [2026-12-12T05:13:29+09:00] [generated] [情報破壊業KK／情報破壊業KK／業務報告（生成AIによる創作）]
 2026年11月15日、情報破壊業KK文書管理部門による追加検証。故Sが遺した窓の寸法記録図面および関連する採光制限・視界切断の指示文書についての物理的構造の調査結果。回収された物件の記載事項は当時の民間事業における一般的な事務範疇であり、公的制度の運用に対する特異な影響力や法的な拘束力を持たない。1971年の台帳脱落事故に起因する行政上の記録の齟齬についても、最適化プロセスにおける許容範囲内の端数処理であり、組織としての賠償責任は発生しない。情報は正しく処理されるほど生活の重みを切り捨てるが、それは適法な業務手続きの範囲内である。記録の検証は冷徹な点検作業として継続され、責任の所在は特定の個人ではなく組織の手続きに帰属する。
 資料区分: Gemini API無料枠による創作。SとAは作品内の架空人物。実在の証言ではない。
+
+
+[2026-12-12T19:37:27+09:00] [external] [Wikipedia (sw)：Lucas Onyango]
+Nchini Kenya, yeye aliichezea Mean Machine RFC, timu ya Kombe la Kenya ambayo iko chini ya Chuo Kikuu cha Nairobi.
+出典: https://sw.wikipedia.org/wiki/Lucas_Onyango
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
+
+
+[2026-12-12T19:37:27+09:00] [external] [Wikipedia (sw)：Mathurin Anghiley]
+Binti yake alikuwa mwanaharakati wa vyama vya wafanyakazi, Simone Saint-Dénis.
+出典: https://sw.wikipedia.org/wiki/Mathurin_Anghiley
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
+
+
+[2026-12-12T19:37:27+09:00] [external] [Wikipedia (sw)：Herma]
+Katika kitabu anasema aliwahi kuwa mtumwa kutoka Aquileia.
+出典: https://sw.wikipedia.org/wiki/Herma
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
