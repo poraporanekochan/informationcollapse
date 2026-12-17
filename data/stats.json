@@ -8,6 +8,6 @@
   "external_record_count": 833,
   "aozora_record_count": 0,
   "last_actual_ai_generation": "2026-12-17T23:40:26+09:00",
-  "as_of": "2026-12-17T23:40:26+09:00",
+  "as_of": "2026-12-18T04:25:51+09:00",
   "definition": "archive/内の公開TXTファイルをUTF-8で符号化した実バイト数×8。ブラウザの表示ビット数とは別。"
 }
