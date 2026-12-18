@@ -1,27 +1,23 @@
 {
-  "run_at": "2026-12-19T00:17:36+09:00",
+  "run_at": "2026-12-19T04:52:22+09:00",
   "trigger": "schedule",
-  "run_id": "50324714825",
-  "previous_run_at": "2026-12-18T17:30:20+09:00",
+  "run_id": "50375865858",
+  "previous_run_at": "2026-12-19T00:17:36+09:00",
   "gemini": {
     "status": "error",
     "detail": "HTTPError: HTTP Error 503: Service Unavailable",
     "new": 0
   },
   "aozora": {
-    "status": "no_results",
-    "fetched": 0,
-    "target_max": 2
+    "status": "not_due"
   },
   "wikipedia": {
-    "status": "ok",
-    "fetched": 3,
-    "target_max": 3
+    "status": "not_due"
   },
   "new": {
     "generated": 0,
     "aozora": 0,
-    "external": 3
+    "external": 0
   },
   "errors": [],
   "last_success": {
