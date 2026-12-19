@@ -298,7 +298,7 @@
       return;
     }
     const chunk=current.letters.slice(current.pos,current.pos+4).join('');
-    current.pos+=Math.min(3,current.letters.length-current.pos);
+    current.pos+=Math.min(4,current.letters.length-current.pos);
     current.node.append(document.createTextNode(chunk));
     shownBits+=BigInt(encoder.encode(chunk).length*8);
     updateBits();
