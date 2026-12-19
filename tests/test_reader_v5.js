@@ -31,7 +31,7 @@ const sandbox={console,TextEncoder,Intl,Promise,Math,Array,Set,Map,Date,BigInt,U
 sandbox.globalThis=sandbox;vm.createContext(sandbox);vm.runInContext(root,sandbox);
 (async()=>{
  for(let i=0;i<2400 && observed.length<30;i++){
-   for(const t of timers)if(t.ms===1000)t.fn();
+   for(const t of timers)if(t.ms===20)t.fn();
    await new Promise(resolve=>setImmediate(resolve));
  }
  assert.strictEqual(observed.length,30,'show 30 passages');
