@@ -307,6 +307,6 @@
   }
   updateBits();
   Promise.allSettled([prepareHistory(),updateCatalog()]).then(()=>{ready=true;emit();});
-  setInterval(emit,1000);
+  setInterval(emit,20);
   setInterval(updateCatalog,60000);
 })();
