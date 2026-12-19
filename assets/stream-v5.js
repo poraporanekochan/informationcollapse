@@ -297,7 +297,7 @@
       }
       return;
     }
-    const chunk=current.letters.slice(current.pos,current.pos+3).join('');
+    const chunk=current.letters.slice(current.pos,current.pos+4).join('');
     current.pos+=Math.min(3,current.letters.length-current.pos);
     current.node.append(document.createTextNode(chunk));
     shownBits+=BigInt(encoder.encode(chunk).length*8);
