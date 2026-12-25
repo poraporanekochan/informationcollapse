@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-25T16:45:36+09:00",
+  "run_at": "2026-12-26T00:16:27+09:00",
   "trigger": "schedule",
-  "run_id": "51749739561",
-  "previous_run_at": "2026-12-25T10:15:36+09:00",
+  "run_id": "51805659781",
+  "previous_run_at": "2026-12-25T16:45:36+09:00",
   "gemini": {
-    "status": "ok",
-    "detail": "",
-    "new": 4
+    "status": "error",
+    "detail": "HTTPError: HTTP Error 503: Service Unavailable",
+    "new": 0
   },
   "aozora": {
     "status": "not_due"
@@ -15,7 +15,7 @@
     "status": "not_due"
   },
   "new": {
-    "generated": 4,
+    "generated": 0,
     "aozora": 0,
     "external": 0
   },
