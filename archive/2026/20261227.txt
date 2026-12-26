@@ -18,3 +18,24 @@
 [2026-12-27T03:34:30+09:00] [generated] [情報破壊業KK／情報破壊業KK／情報破壊業KK／業務報告（生成AIによる創作）]
 2026年11月16日、情報破壊業KK文書管理部門による最終検証。故Sが遺した屋根裏配線変更図の断片および関連する配電盤記録の物理的構造の調査結果。回収された物件の記載事項は当時の民間事業における一般的な事務範疇であり、公的制度の運用に対する特異な影響力や法的な拘束力を持たない。1971年の台帳脱落事故に起因する行政上の記録の齟齬についても、最適化プロセスにおける許容範囲内の端数処理であり、組織としての賠償責任は発生しない。情報は正しく処理されるほど生活の重みを切り捨てるが、それは適法な業務手続きの範囲内である。記録の検証は冷徹な点検作業として完了し、責任の所在は特定の個人ではなく組織の手続きに帰属する。
 資料区分: Gemini API無料枠による創作。SとAは作品内の架空人物。実在の証言ではない。
+
+
+[2026-12-27T07:24:32+09:00] [external] [Wikipedia (id)：The Witch's Diner]
+The Witch's Diner (Hangul: 마녀식당으로 오세요; RR: Manyeosikdang-euro Oseyo; har.
+出典: https://id.wikipedia.org/wiki/The_Witch%27s_Diner
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
+
+
+[2026-12-27T07:24:32+09:00] [external] [Wikipedia (id)：Gimpu, Kulawi Selatan, Sigi]
+Pada tahun 2016, desa ini memiliki penduduk sebanyak 791 jiwa dengan kepadatan penduduk mencapai 27 jiwa/km².
+出典: https://id.wikipedia.org/wiki/Gimpu,_Kulawi_Selatan,_Sigi
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
+
+
+[2026-12-27T07:24:32+09:00] [external] [Wikipedia (id)：Finschia chloroxantha]
+Spesies ini merupakan yang paling umum dan tersebar luas dari empat spesies Finschia yang saat ini telah dideskripsikan.
+出典: https://id.wikipedia.org/wiki/Finschia_chloroxantha
+利用条件: CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0/
+資料区分: 公開記事の一文を引用。全文ではなく抜粋。ウェブ全体からの一様な無作為標本ではない。
