@@ -1,33 +1,37 @@
 {
-  "run_at": "2026-12-30T07:29:25+09:00",
+  "run_at": "2026-12-30T11:59:14+09:00",
   "trigger": "schedule",
-  "run_id": "52627674971",
-  "previous_run_at": "2026-12-30T01:38:40+09:00",
+  "run_id": "52667116936",
+  "previous_run_at": "2026-12-30T07:29:25+09:00",
   "gemini": {
     "status": "ok",
     "detail": "",
     "new": 4
   },
   "aozora": {
-    "status": "not_due"
+    "status": "no_results",
+    "fetched": 0,
+    "target_max": 2
   },
   "wikipedia": {
-    "status": "not_due"
+    "status": "ok",
+    "fetched": 3,
+    "target_max": 3
   },
   "new": {
     "generated": 4,
     "aozora": 0,
-    "external": 0
+    "external": 3
   },
   "errors": [],
   "last_success": {
-    "gemini": "2026-12-30T07:29:25+09:00",
+    "gemini": "2026-12-30T11:59:14+09:00",
     "aozora": null,
-    "wikipedia": "2026-12-29T10:02:01+09:00"
+    "wikipedia": "2026-12-30T11:59:14+09:00"
   },
   "stale_external_collection": false,
-  "total_unique": 1369,
-  "published_bits": "7697592",
+  "total_unique": 1376,
+  "published_bits": "7748104",
   "v5_policy": {
     "story_documents_per_ai_success": 3,
     "kk_documents_per_ai_success": 1,
