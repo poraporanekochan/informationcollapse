@@ -1,12 +1,12 @@
 {
-  "run_at": "2027-01-01T04:46:51+09:00",
+  "run_at": "2027-01-01T09:58:51+09:00",
   "trigger": "schedule",
-  "run_id": "53027873990",
-  "previous_run_at": "2026-12-31T20:53:48+09:00",
+  "run_id": "53065827106",
+  "previous_run_at": "2027-01-01T04:46:51+09:00",
   "gemini": {
-    "status": "error",
-    "detail": "HTTPError: HTTP Error 503: Service Unavailable",
-    "new": 0
+    "status": "ok",
+    "detail": "",
+    "new": 4
   },
   "aozora": {
     "status": "not_due"
@@ -15,19 +15,19 @@
     "status": "not_due"
   },
   "new": {
-    "generated": 0,
+    "generated": 4,
     "aozora": 0,
     "external": 0
   },
   "errors": [],
   "last_success": {
-    "gemini": "2026-12-31T20:53:48+09:00",
+    "gemini": "2027-01-01T09:58:51+09:00",
     "aozora": null,
     "wikipedia": "2026-12-31T12:51:53+09:00"
   },
   "stale_external_collection": false,
-  "total_unique": 1395,
-  "published_bits": "7898160",
+  "total_unique": 1399,
+  "published_bits": "7932160",
   "v5_policy": {
     "story_documents_per_ai_success": 3,
     "kk_documents_per_ai_success": 1,
